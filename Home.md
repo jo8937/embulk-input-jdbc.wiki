@@ -1,2 +1,1 @@
-Welcome to the embulk-input-jdbc wiki!
-ss
+some sqlserver bug fix version
